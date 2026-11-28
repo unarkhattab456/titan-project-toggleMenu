@@ -6,7 +6,7 @@
 
 <br />
 
-<a href="https://USERNAME.github.io/REPO-NAME/">
+<a href=" https://unarkhattab456.github.io/titan-project-toggleMenu/">
   <img src="https://img.shields.io/badge/%F0%9F%9A%80%20LIVE%20DEMO-Click%20Here-ff0080?style=for-the-badge&labelColor=1a1a2e" alt="Live Demo" />
 </a>
 <a href="https://github.com/USERNAME/REPO-NAME">
@@ -36,7 +36,7 @@
 
 <div align="center">
 
-### 👉 [**Click here to view the Live Website**](https://USERNAME.github.io/REPO-NAME/) 👈
+### 👉 [**Click here to view the Live Website**]( https://unarkhattab456.github.io/titan-project-toggleMenu/) 👈
 
 </div>
 
